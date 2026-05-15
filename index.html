@@ -6,6 +6,30 @@
     <title>Document</title>
 </head>
 <body>
-    
+    <body class="min-h-screen flex items-center justify-center bg-gradient-to-r from-slate-50 to-slate-200 p-4">
+
+  <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl border border-slate-200 p-6 sm:p-8 space-y-6">
+
+    <div class="text-center space-y-2">
+      <div class="text-4xl">🧮</div>
+      <h1 class="text-2xl font-bold text-slate-800">Secuencia de Fibonacci</h1>
+      <p class="text-slate-500 text-sm">Introduce cuántos números quieres ver</p>
+    </div>
+
+    <input id="numero" type="number" min="1" max="50"
+      class="w-full p-4 rounded-2xl border border-slate-300 focus:ring-4 focus:ring-cyan-200 outline-none text-lg"
+      placeholder="Ej: 10" />
+
+    <button onclick="generarFibonacci()"
+      class="w-full py-4 rounded-2xl bg-gradient-to-r from-cyan-500 to-blue-500 text-white font-semibold text-lg hover:scale-[1.02] active:scale-95 transition">
+      Generar
+    </button>
+
+    <div id="resultado"
+      class="text-center text-sm sm:text-base font-semibold text-slate-700 bg-slate-50 border border-slate-200 rounded-2xl p-4 min-h-[60px] flex items-center justify-center flex-wrap">
+    </div>
+
+  </div>
+    <script src="app.js"></script>
 </body>
 </html>
